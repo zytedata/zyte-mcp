@@ -1,0 +1,21 @@
+# Zyte MCP
+
+> Zyte MCP is Zyte's official hosted Model Context Protocol server. It gives AI agents web scraping, browser rendering, AI data extraction and web search through Zyte API, plus Scrapy Cloud and Zyte Agent tools, at https://mcp.zyte.com/v1/mcp (Streamable HTTP, OAuth sign-in).
+
+This repository holds docs, client configs and examples. It does not contain the server implementation: the server is hosted by Zyte and is closed source. There is nothing to install locally.
+
+## Setup
+- [README: set up your client](https://github.com/zytedata/zyte-mcp/blob/main/README.md#set-up-your-client): Claude Code, claude.ai, ChatGPT, VS Code, Codex CLI, Copilot CLI, any MCP client
+- [Client config files](https://github.com/zytedata/zyte-mcp/blob/main/examples/clients/README.md)
+
+## Docs
+- [Zyte MCP docs](https://docs.zyte.com/zyte-web-data/mcp.md): tools, authentication, billing, troubleshooting
+- [Zyte Agent](https://github.com/zytedata/zyte-agent/blob/main/README.md): build, deploy, monitor and self-heal Scrapy spiders through Zyte MCP
+- [Zyte Agent docs](https://docs.zyte.com/zyte-agent/get-started.md)
+- [Zyte pricing](https://www.zyte.com/pricing.md)
+
+## Optional
+- [Example prompts](https://github.com/zytedata/zyte-mcp/blob/main/examples/prompts.md)
+- [Zyte docs index](https://docs.zyte.com/llms.txt)
+- [Video: Your AI agent deserves better web access](https://www.youtube.com/watch?v=wbaVOWvCUgc): WebFetch vs Zyte MCP on the same page, then a tour of the tools (5 min)
+- [Video: Use AI to plan a more reliable web scrape](https://www.youtube.com/watch?v=0l2LBOBqk5s): planning a crawl with Claude and Zyte MCP (9 min)
