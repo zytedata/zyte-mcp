@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zyte/mcp",
+  "title": "Zyte MCP",
+  "description": "Web scraping, browser rendering, AI extraction and search for AI agents, plus Scrapy Cloud.",
+  "version": "1.0.1",
+  "websiteUrl": "https://docs.zyte.com/zyte-web-data/mcp.html",
+  "repository": {
+    "url": "https://github.com/zytedata/zyte-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.zyte.com/v1/mcp"
+    }
+  ]
+}
