@@ -1,4 +1,4 @@
-# {{REPO_NAME}}
+# zyte-mcp
 
 > Created from **zyte-service-template** by the Zyte repo governance portal.
 
